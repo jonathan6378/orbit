@@ -1,0 +1,14 @@
+{
+  "rules": {
+    "widgets": {
+      "$userId": {
+        "latest": {
+          ".read": "auth != null && auth.uid == $userId",
+          ".write": "auth != null"
+        }
+      }
+    },
+    ".read": false,
+    ".write": false
+  }
+}

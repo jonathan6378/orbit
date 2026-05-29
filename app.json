@@ -1,0 +1,60 @@
+{
+  "expo": {
+    "name": "Orbit",
+    "slug": "orbit-widget",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./src/assets/images/icon.png",
+    "scheme": "orbit",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./src/assets/images/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#FAFAF8"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.orbit.widget",
+      "buildNumber": "1",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Orbit needs camera access to capture photos for your widget",
+        "NSPhotoLibraryUsageDescription": "Orbit needs photo library access to share memories"
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./src/assets/images/adaptive-icon.png",
+        "backgroundColor": "#FAFAF8"
+      },
+      "package": "com.orbit.widget",
+      "versionCode": 1,
+      "permissions": [
+        "CAMERA",
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE",
+        "VIBRATE",
+        "RECEIVE_BOOT_COMPLETED"
+      ]
+    },
+    "plugins": [
+      "expo-router",
+      "expo-camera",
+      "expo-image-picker",
+      "expo-notifications",
+      "@react-native-firebase/app",
+      "@react-native-firebase/auth",
+      [
+        "expo-font",
+        {
+          "fonts": ["./src/assets/fonts/Inter-Regular.ttf", "./src/assets/fonts/Inter-Medium.ttf", "./src/assets/fonts/Inter-SemiBold.ttf", "./src/assets/fonts/Inter-Bold.ttf"]
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "your-project-id"
+      }
+    }
+  }
+}

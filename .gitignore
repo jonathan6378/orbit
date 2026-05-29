@@ -1,0 +1,50 @@
+# Dependencies
+node_modules/
+functions/node_modules/
+admin/node_modules/
+
+# Build outputs
+functions/lib/
+admin/.next/
+admin/out/
+*.tsbuildinfo
+
+# Environment
+.env
+.env.local
+.env.production
+
+# Firebase
+.firebase/
+firebase-debug.log
+
+# Expo
+.expo/
+dist/
+web-build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Native builds
+android/app/build/
+ios/Pods/
+ios/build/
+*.jks
+*.keystore
+
+# Secrets
+google-services.json
+GoogleService-Info.plist
+*.p8
+*.p12
+*.mobileprovision
+
+# Test
+coverage/

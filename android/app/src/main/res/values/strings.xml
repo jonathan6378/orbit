@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Orbit</string>
+    <string name="widget_description">Show live photos from your friends on your homescreen</string>
+    <string name="widget_name">Orbit Widget</string>
+</resources>
