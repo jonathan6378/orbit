@@ -1,4 +1,4 @@
-# ○ Orbit — Live Photo Widget Social App
+#  Orbit — Live Photo Widget Social app
 
 > "Be on their homescreen."
 
